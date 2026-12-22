@@ -1,0 +1,10 @@
+{
+  "event_id": "evt_001",
+  "event_type": "conversation.completed",
+  "customer_name": "Jane Doe",
+  "phone": "+12025550101",
+  "conversation_id": "conv_123",
+  "outcome": "completed",
+  "summary": "Customer completed onboarding successfully.",
+  "confidence": 0.94
+}
